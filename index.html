@@ -1,25 +1,156 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Java Programming</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 0;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .links {
+            margin-top: 25px;
+            line-height: 2;
+        }
+
+        .table-container {
+            display: flex;
+            justify-content: center;
+            width: 100%;
+            margin: 40px auto;
+        }
+
+        .topics-table {
+            width: 60%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        .topics-table th,
+        .topics-table td {
+            border: 1px solid black;
+            padding: 12px;
+        }
+
+        .topics-table th {
+            background-color: #e6e6e6;
+        }
+
+        .topics-table td:nth-child(1),
+        .topics-table td:nth-child(2) {
+            font-weight: bold;
+        }
+
+        /* Responsive layout for tablets and mobile */
+        @media screen and (max-width: 768px) {
+            body {
+                margin: 10px;
+            }
+
+            .topics-table {
+                width: 100%;
+            }
+
+            .topics-table th,
+            .topics-table td {
+                padding: 8px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
     <h1>Java Programming</h1>
 
-    <h2>Links</h2>
-    <a href="https://courseware.cutm.ac.in/course/1224">courseware link</a> <br>
-    <h2>TEXTBOOK LINK : <a href="/jp/slides/jp_book.pdf">pdf</a></h2> <br>
-    <span>JOY WITH JAVA LINK : </span><a href="https://cse.iitkgp.ac.in/~dsamanta/joywithjava/index.php">link</a> <br>
-    <br><br><br><br><br>
+    <div class="links">
 
-    <table border="1">
-        <tr>
-            <th>Topic</th>
-            <th>Resources</th>
-            <th>Readings</th>
-        </tr>
-    </table>
+        <h2>Links</h2>
+
+        <a href="https://courseware.cutm.ac.in/course/1224"
+           target="_blank">
+            Courseware Link
+        </a>
+
+        <br>
+
+        <h2>
+            TEXTBOOK LINK :
+            <a href="https://revanth58.github.io/jp/slides/jp_book.pdf"
+               target="_blank">
+                PDF
+            </a>
+        </h2>
+
+        <span>JOY WITH JAVA LINK : </span>
+
+        <a href="https://cse.iitkgp.ac.in/~dsamanta/joywithjava/index.php"
+           target="_blank">
+            Link
+        </a>
+
+    </div>
+
+    <div class="table-container">
+
+        <table class="topics-table">
+
+            <tr>
+                <th>Module</th>
+                <th>Topic</th>
+                <th>Resources</th>
+                <th>Readings</th>
+            </tr>
+
+            <!-- MODULE 01 -->
+
+            <tr>
+                <td rowspan="5">Module 01</td>
+                <td>Variables and Operators</td>
+                <td><a href = "https://revanth58.github.io/jp/slides/02_operators.pdf">slides</a><span>(these are C programming slides but, read for understanding, concepts are same)</span></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <td>If Else</td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <td>Loops</td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <td>Arrays</td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <td>Functions</td>
+                <td></td>
+                <td></td>
+            </tr>
+
+
+
+        </table>
+
+    </div>
 
 </body>
 </html>
