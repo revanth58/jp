@@ -19,6 +19,12 @@
             text-align: center;
         }
 
+        .content-container {
+            width: 70%;
+            margin: 0 auto;
+            text-align: left;
+        }
+
         .links {
             margin-top: 25px;
             line-height: 2;
@@ -32,7 +38,7 @@
         }
 
         .topics-table {
-            width: 60%;
+            width: 70%;
             border-collapse: collapse;
             text-align: center;
         }
@@ -41,21 +47,21 @@
         .topics-table td {
             border: 1px solid black;
             padding: 12px;
+            font-weight: normal;
         }
 
         .topics-table th {
             background-color: #e6e6e6;
         }
 
-        .topics-table td:nth-child(1),
-        .topics-table td:nth-child(2) {
-            font-weight: bold;
-        }
-
         /* Responsive layout for tablets and mobile */
         @media screen and (max-width: 768px) {
             body {
                 margin: 10px;
+            }
+
+            .content-container {
+                width: 100%;
             }
 
             .topics-table {
@@ -68,37 +74,38 @@
             }
         }
     </style>
+
+    <base target="_blank">
 </head>
 
 <body>
 
     <h1>Java Programming</h1>
 
-    <div class="links">
+    <div class="content-container">
 
-        <h2>Links</h2>
+        <div class="links">
 
-        <a href="https://courseware.cutm.ac.in/course/1224"
-           target="_blank">
-            Courseware Link
-        </a>
+            <h2>Links</h2>
 
-        <br>
-
-        <h2>
-            TEXTBOOK LINK :
-            <a href="https://revanth58.github.io/jp/slides/jp_book.pdf"
-               target="_blank">
-                PDF
+            <a href="https://courseware.cutm.ac.in/course/1224">
+                Courseware Link
             </a>
-        </h2>
 
-        <span>JOY WITH JAVA LINK : </span>
+            <br>
 
-        <a href="https://cse.iitkgp.ac.in/~dsamanta/joywithjava/index.php"
-           target="_blank">
-            Link
-        </a>
+            <h2>
+                TEXTBOOK LINK :
+                <a href="slides/jp_book.pdf">PDF</a>
+            </h2>
+
+            <span>JOY WITH JAVA LINK : </span>
+
+            <a href="https://cse.iitkgp.ac.in/~dsamanta/joywithjava/index.php">
+                Link
+            </a>
+
+        </div>
 
     </div>
 
@@ -110,43 +117,47 @@
                 <th>module</th>
                 <th>topic</th>
                 <th>resources</th>
-                <th>readings</th>
+                <th>extra readings</th>
+                <th>practice questions/programs</th>
             </tr>
 
             <!-- MODULE 01 -->
 
             <tr>
-                <td rowspan="5">Module 01</td>
-                <td>Variables and Operators</td>
-                <td><a href = "https://revanth58.github.io/jp/slides/02_operators.pdf">slides</a><span>(these are C programming slides but, read for understanding, concepts are same)</span></td>
-                <td></td>
-            </tr>
-
-            <tr>
-                <td>If Else</td>
+                <td rowspan="5">module 1</td>
+                <td>variables, data types and their limits, operators</td>
+                <td><a href="slides/mod1/01_intro.pdf">slides</a></td>
                 <td></td>
                 <td></td>
             </tr>
 
             <tr>
-                <td>Loops</td>
+                <td>if else, switch case statements</td>
+                <td><a href="slides/mod1/02_ifelse.pdf">slides</a></td>
                 <td></td>
                 <td></td>
             </tr>
 
             <tr>
-                <td>Arrays</td>
+                <td>loops : while, for, do-while</td>
+                <td><a href="slides/mod1/03_loops_all.pdf">slides</a></td>
                 <td></td>
                 <td></td>
             </tr>
 
             <tr>
-                <td>Functions</td>
+                <td>arrays</td>
+                <td></td>
                 <td></td>
                 <td></td>
             </tr>
 
-
+            <tr>
+                <td>functions</td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
 
         </table>
 
